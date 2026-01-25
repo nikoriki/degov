@@ -7,6 +7,7 @@ de.gov is a high-performance league of legends skin management utility. engineer
 ### features
 
 - automated skin synchronization and deployment
+- custom mods with custom categories for each mod
 - real-time game client detection
 - integrated asset discovery and management
 - advanced favorites and collection tracking
