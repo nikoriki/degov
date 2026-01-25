@@ -48,7 +48,7 @@ the platform features an automated update mechanism to ensure compatibility with
 - repository: https://github.com/nikoriki/degov
 - issue tracker: https://github.com/nikoriki/degov/issues
 - release history: https://github.com/nikoriki/degov/releases
-- discord https://discord.com/invite/5GRBER4HNv
+- discord https://discord.gg/6JuBtBQdCy
 - original repo https://github.com/hoangvu12/bocchi
 
 special thanks to https://github.com/hoangvu12 for making bocchi, as this is a modification of their program, including custom mods and continued support/updates.
