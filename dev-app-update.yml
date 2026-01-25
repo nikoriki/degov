@@ -1,0 +1,5 @@
+provider: github
+owner: nikoriki
+repo: degov
+releaseType: release
+updaterCacheDirName: degov-updater

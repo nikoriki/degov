@@ -1,0 +1,45 @@
+# de.gov
+
+### overview
+
+de.gov is a high-performance league of legends skin management utility. engineered with electron and react, it provides a streamlined interface for managing client-side modifications. this software is designed for windows and is not affiliated with riot games.
+
+### features
+
+- automated skin synchronization and deployment
+- real-time game client detection
+- integrated asset discovery and management
+- advanced favorites and collection tracking
+- localized interface support
+- peer-to-peer sync capabilities
+
+### installation
+
+download the executable from the releases page. for source-based installation:
+
+```bash
+pnpm install
+npm run build:win
+```
+
+### development
+
+to initialize the development environment:
+
+1. install dependencies: `pnpm install`
+2. launch development server: `npm run dev`
+3. compile for production: `npm run build:win`
+
+### configuration
+
+application state is persisted in the local appdata directory. configuration options including language, paths, and themes are accessible through the internal settings interface.
+
+### updates
+
+the platform features an automated update mechanism to ensure compatibility with the latest game versions. update status is managed within the client.
+
+### links
+
+- repository: https://github.com/nikoriki/degov
+- issue tracker: https://github.com/nikoriki/degov/issues
+- release history: https://github.com/nikoriki/degov/releases
