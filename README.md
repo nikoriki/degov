@@ -47,4 +47,4 @@ the platform features an automated update mechanism to ensure compatibility with
 - discord https://discord.com/invite/5GRBER4HNv
 - original repo https://github.com/hoangvu12/bocchi
 
-special thanks to https://github.com/hoangvu12 for making bocchi, as this is a modification of his program, including custom mods and continued support/updates.
+special thanks to https://github.com/hoangvu12 for making bocchi, as this is a modification of their program, including custom mods and continued support/updates.
