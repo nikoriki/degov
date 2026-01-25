@@ -14,6 +14,10 @@ de.gov is a high-performance league of legends skin management utility. engineer
 - localized interface support
 - peer-to-peer sync capabilities
 
+# warning
+
+exalted skins do not WORK with the program, they MUST be added as a custom mod, guide in the discord.
+
 ### installation
 
 download the executable from the releases page. for source-based installation:
