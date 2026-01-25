@@ -8,7 +8,7 @@ import { uiSoundVolumeAtom } from '../store/atoms'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from './ui/dialog'
 import { LCUStatusIndicator } from './LCUStatusIndicator'
 import { useGameDetection } from '../hooks/useGameDetection'
-import logoImg from '../../../../Untitled-2.png'
+import logoImg from '../../../../build/logo.png'
 import { showSettingsDialogAtom } from '../store/atoms/ui.atoms'
 import {
   leagueClientEnabledAtom,
@@ -247,7 +247,7 @@ export function TitleBar({ appVersion }: TitleBarProps) {
             variant="ghost"
             size="icon"
             className="w-8 h-8 rounded"
-            onClick={() => handleOpenExternal('https://discord.gg/5GRBER4HNv')}
+            onClick={() => handleOpenExternal('https://discord.gg/6JuBtBQdCy')}
             aria-label={t('social.joinDiscord')}
             title={t('social.joinDiscord')}
           >

@@ -1,6 +1,6 @@
 {
   "name": "degov",
-  "version": "1.25.17",
+  "version": "1.25.18",
   "description": "de.gov - League of Legends Skin Changer",
   "main": "./out/main/index.js",
   "author": "de.gov Team",
